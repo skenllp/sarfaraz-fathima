@@ -26,7 +26,7 @@ WeddingInvitation/
 ## Couple Details
 
 - **Groom:** Sarfaraz Ali G.S, S/o Ameer Ali AGC & Khadeeja GS (grandson of Late Kunnath Ameer Ali & Late AP Ahmed Haji), GS House, Near Post Office, Padne
-- **Bride:** Fathima Ap, D/o Jafar K & Sameera Ap, Fathima’s, Mettammal
+- **Bride:** Fathima Ap, D/o Jafar K & Sameera Ap, Grand D/o - MT Abdul Kadher Hajji & S Asainar Hajji, Fathima’s, Mettammal
 
 ## Events
 
